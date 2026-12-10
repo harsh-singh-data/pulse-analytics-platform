@@ -30,7 +30,7 @@ flowchart LR
 
 <!--AUTO-->
 ## All results
-- Served **200+ users of two companies** from **one login** by building Pulse
+- duplicate *(in progress)*
 - Kept **Sundrop** data **15 minutes fresh** by pulling **Oracle ERP** sales, inventory and orders into **PostgreSQL**
 - Gave **Del Monte** the same boards by reading its **Azure SQL ERP read-only** into a **separate schema**
 - Onboarded **Sales, Procurement and Manufacturing** with **only their vertical's reports** via scripted accounts
@@ -51,6 +51,8 @@ flowchart LR
 - Auto-filled pack price for new SKUs by reading the **ERP grade as MRP**, flagging each fill for review
 - Put **3 Bizom field reports (1.86M order lines, 1.06M calls)** on Pulse's Download page with a **daily 06:30 pull**
 - Presented the analytics roadmap to leadership with a **Pulse leadership deck**
+- Put the ERP's **OTIF (67 columns)** and **PCR batch-cost (35 columns)** reports on Pulse's Download page with a **nightly load**, after fixing an Oracle org-context bug that silently returned **0 rows**
+- Retired a **laptop-bound Power BI + Oracle refresh** by moving every data pull to a **Linux server** (single source of truth from **31 Aug 2026**)
 <!--/AUTO-->
 
 ## Engineering choices
