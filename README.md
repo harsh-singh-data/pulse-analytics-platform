@@ -30,7 +30,7 @@ flowchart LR
 
 <!--AUTO-->
 ## All results
-- duplicate *(in progress)*
+- Served **200+ users of two companies** from **one login** by building Pulse
 - Kept **Sundrop** data **15 minutes fresh** by pulling **Oracle ERP** sales, inventory and orders into **PostgreSQL**
 - Gave **Del Monte** the same boards by reading its **Azure SQL ERP read-only** into a **separate schema**
 - Onboarded **Sales, Procurement and Manufacturing** with **only their vertical's reports** via scripted accounts
