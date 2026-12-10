@@ -28,17 +28,30 @@ flowchart LR
   W --> AI[Ask Pulse<br/>LLM agent]
 ```
 
-## Results
-- Served **200+ users of two companies** from **one login**, each vertical seeing **only its own reports**
-- Kept Sundrop data **15 minutes fresh** by pulling Oracle ERP sales, inventory and orders into PostgreSQL
-- Gave Del Monte the same boards by reading its **Azure SQL ERP read-only** into a separate schema
-- Stopped **42 of 253 bad refreshes** reaching users with a reconciliation gate on every load
-- Caught silent failures (stale refresh, drift, unmapped SKUs) with a **7-probe alerter**
-- Mapped **1,000+ SKUs** into one **7-level hierarchy**, and **2,743 Del Monte codes** into a 5-level one with monthly value unchanged
-- Matched the ERP's own inventory report on **10,989 of 10,989 transactions**
-- Exposed a **~20-point fill-rate overstatement** (gross 75–84% vs net 99%) by fixing the cancelled-quantity denominator
+<!--AUTO-->
+## All results
+- Served **200+ users of two companies** from **one login** by building Pulse
+- Kept **Sundrop** data **15 minutes fresh** by pulling **Oracle ERP** sales, inventory and orders into **PostgreSQL**
+- Gave **Del Monte** the same boards by reading its **Azure SQL ERP read-only** into a **separate schema**
+- Onboarded **Sales, Procurement and Manufacturing** with **only their vertical's reports** via scripted accounts
+- Tracked adoption **team by team** by mapping each account to **team and rank from Active Directory**
+- Measured real usage (**45 event types**, engaged time) by building **server-stamped telemetry** into Pulse
+- Stopped **42 of 253 bad refreshes** reaching users by putting a **reconciliation gate** on every data load
+- Caught **silent failures** (stale refresh, drift, unmapped SKUs) by building a **7-probe alerter** with de-dup
+- Mapped **1,000+ SKUs** into one **7-level hierarchy** by rebuilding the item-code join and auto-mapping
+- Matched the ERP report on **10,989 of 10,989 transactions** by rebuilding its SQL from Oracle tables
+- Exposed a **~20-pt fill-rate overstatement** (gross 75-84% vs net 99%) by fixing the cancelled-qty denominator
+- Sent manufacturing heads **weekly per-person usage** by automating an HTML mail from telemetry
 - Built **pivot_table_pro**, an in-house **React chart plugin for Superset** (drill/collapse, derived metrics, distinct-count subtotals) used by **10 charts**
-- Measured real adoption with **server-stamped telemetry (45 event types)**, mapped to team and rank from Active Directory
+- Let every user **save a default filter view per report** (desktop and phone) by storing **Superset permalinks** per user
+- Surfaced **₹3 Cr of vending (VIB) sales** hidden in HFS/MT by making a **67-area business map** the authority for region and channel
+- Replaced a manual ERP export with a **daily 05:00 IST stock mail** carrying all **33 ERP columns**, rebuilt from Oracle tables
+- Mapped **2,743 Del Monte codes** into a **5-level hierarchy** across sales and fill rate with **monthly value unchanged**
+- Counted **distinct distributors billed** per territory x category (Aug-26: **1,338 real vs 1,513 summed**) by adding non-additive subtotals to the pivot plugin
+- Auto-filled pack price for new SKUs by reading the **ERP grade as MRP**, flagging each fill for review
+- Put **3 Bizom field reports (1.86M order lines, 1.06M calls)** on Pulse's Download page with a **daily 06:30 pull**
+- Presented the analytics roadmap to leadership with a **Pulse leadership deck**
+<!--/AUTO-->
 
 ## Engineering choices
 - **Never ship an empty load.** Every loader refuses to replace data with an empty or shrunken pull and keeps the last good copy.
