@@ -47,7 +47,7 @@ flowchart LR
 - Surfaced **₹3 Cr of vending (VIB) sales** hidden in HFS/MT by making a **67-area business map** the authority for region and channel
 - Replaced a manual ERP export with a **daily 05:00 IST stock mail** carrying all **33 ERP columns**, rebuilt from Oracle tables
 - Mapped **2,743 Del Monte codes** into a **5-level hierarchy** across sales and fill rate with **monthly value unchanged**
-- Counted **distinct distributors billed** per territory x category (Aug-26: **1,338 real vs 1,513 summed**) by adding non-additive subtotals to the pivot plugin
+- Counted **distinct distributors billed** per territory x category (Aug-26: **1,338 real vs 1,513 summed**) by adding non-additive subtotals to the pivot plugin; extended it to a **GT potential-SKU growth tracker** (5 price-point packs x 5 regions x ~40 areas, LM vs L3M DBs billed and units per DB, e.g. R20 IPC in **395 of 1,377** ACT II DBs in Nov) where every number drills to its distributor list, all **reconciled with 0 mismatches**
 - Auto-filled pack price for new SKUs by reading the **ERP grade as MRP**, flagging each fill for review
 - Put **3 Bizom field reports (1.86M order lines, 1.06M calls)** on Pulse's Download page with a **daily 06:30 pull**
 - Presented the analytics roadmap to leadership with a **Pulse leadership deck**
